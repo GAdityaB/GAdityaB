@@ -33,21 +33,7 @@
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,react,vite,git,github,docker,figma,linux,ubuntu,mysql,mongodb,nodejs,tensorflow,pytorch,matlab&perline=10" />
-
-</p>
-
----
-
-# Badges & Certifications
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/AWS-Serverless%20Knowledge-orange?style=for-the-badge&logo=amazonaws"/>
-<img src="https://img.shields.io/badge/MongoDB-Basics-green?style=for-the-badge&logo=mongodb"/>
-<img src="https://img.shields.io/badge/Google%20Cloud-Generative%20AI-blue?style=for-the-badge&logo=googlecloud"/>
-<img src="https://img.shields.io/badge/IBM-Generative%20AI-black?style=for-the-badge&logo=ibm"/>
-<img src="https://img.shields.io/badge/Cisco-Python%20Essentials-blue?style=for-the-badge&logo=cisco"/>
+<img src="https://skillicons.dev/icons?i=python,html,github,mysql&perline=10" />
 
 </p>
 
@@ -74,9 +60,3 @@
 <img src="https://komarev.com/ghpvc/?username=gadityab&label=Profile%20Views&color=blue&style=for-the-badge"/>
 
 </p>
-
----
-
-# ⚡ Fun Fact
-
-> I enjoy building **AI tools, full-stack apps, and system-level projects** 🚀
