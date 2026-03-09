@@ -53,10 +53,8 @@
 
 ---
 
-# Profile Views
-
-<p align="center">
+<!-- <p align="center">
 
 <img src="https://komarev.com/ghpvc/?username=gadityab&label=Profile%20Views&color=blue&style=for-the-badge"/>
 
-</p>
+</p> -->
